@@ -1,0 +1,28 @@
+httpRoute:
+  allowedCidrs:
+    - 129.16.0.0/16
+  enabled: false
+  securityPolicy: true
+  subdomain: vllm
+image:
+  pullPolicy: Always
+  repository: vllm/vllm-openai
+  tag: v0.27.1
+model:
+  args:
+    - '--trust-remote-code'
+    - '--no-use-tqdm-on-load'
+    - '--gpu-memory-utilization 0.2'
+  name: nomic-ai/nomic-embed-text-v1.5
+resources:
+  cpu: 8
+  gpu: '0.25'
+  gpu_model: NVIDIA A40
+  memory: 16
+service:
+  port: 8000
+  targetPort: 8000
+  type: ClusterIP
+storage:
+  create: true
+  pvc: nomics
