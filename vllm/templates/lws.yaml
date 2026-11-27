@@ -87,7 +87,7 @@ spec:
         volumes:
         - name: cache-volume
           persistentVolumeClaim:
-            claimName: vllm-cache
+            claimName: {{ .Values.storage.pvc }}
         - name: shm
           emptyDir:
             medium: Memory
@@ -129,7 +129,7 @@ spec:
         volumes:
         - name: cache-volume
           persistentVolumeClaim:
-            claimName: vllm-cache
+            claimName: {{ .Values.storage.pvc }}
         - name: shm
           emptyDir:
             medium: Memory

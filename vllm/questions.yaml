@@ -51,13 +51,20 @@ questions:
     default: "vllm-cache"
     required: true
 
+  - variable: storage.size
+    label: "PVC size"
+    description: "Size of the PVC for weight caching (GiB)"
+    type: string
+    default: 100
+    required: true
+
   - variable: storage.create
     label: "Create storage PVC"
     description: "Create a separate PVC for weight caching"
     type: boolean
     default: true
     required: true
-    
+
   - variable: httpRoute.enabled
     label: "Enable HTTPRoute"
     description: "Create HTTPRoute for external access via gateway"

@@ -1,5 +1,6 @@
 storage:
   pvc: "vllm-cache"
+  size: 100
   storageClass: null
   create: true
 
