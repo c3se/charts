@@ -3,13 +3,13 @@ entries:
   jupyterhub:
   - apiVersion: v2
     appVersion: 5.5.1
-    created: "2026-12-22T16:54:36.095547017Z"
+    created: "2026-12-22T16:55:37.721975009Z"
     dependencies:
     - name: jupyterhub
       repository: https://hub.jupyter.org/helm-chart/
       version: 4.4.1
     description: A wrappper around the jupyterhub chart
-    digest: 953cfc57940c4617c4ecdb7634701397f3b86051f03fc8e5a4f294d39efa2cc3
+    digest: b676a264eb0c807ba257c5b43dc65cffe57164495de284f918b1eb91d517dba0
     name: jupyterhub
     type: application
     urls:
@@ -18,7 +18,20 @@ entries:
   litellm:
   - apiVersion: v2
     appVersion: latest
-    created: "2026-12-22T16:54:36.097199646Z"
+    created: "2026-12-22T16:55:37.725398021Z"
+    description: LiteLLM Proxy deployment
+    digest: bb9aee74993a9c7c348ac6fe4793e0acf2f570a1c13afeecfb5b3e8a99965107
+    maintainers:
+    - email: staff@c3se.chalmers.se
+      name: C3SE Staff
+    name: litellm
+    type: application
+    urls:
+    - https://c3se.github.io/charts/litellm-0.0.8.tgz
+    version: 0.0.8
+  - apiVersion: v2
+    appVersion: latest
+    created: "2026-12-22T16:55:37.724950736Z"
     description: LiteLLM Proxy deployment
     digest: b8ca16ec3f54f83778f6b9a57662abbf2db7d7b1ad2b2e6d8bf8295cd53cc3d1
     maintainers:
@@ -31,7 +44,7 @@ entries:
     version: 0.0.7
   - apiVersion: v2
     appVersion: latest
-    created: "2026-12-22T16:54:36.096980919Z"
+    created: "2026-12-22T16:55:37.724425054Z"
     description: LiteLLM Proxy deployment
     digest: 445821f6b50456edc57d34401f040d21941f04062adafaa28329cb4b9283729e
     maintainers:
@@ -44,7 +57,7 @@ entries:
     version: 0.0.6
   - apiVersion: v2
     appVersion: latest
-    created: "2026-12-22T16:54:36.096778487Z"
+    created: "2026-12-22T16:55:37.723997846Z"
     description: LiteLLM Proxy deployment
     digest: d2c60af58f9f6524a63deb3ff2b460d9fc50a5b5af1af92aa81425a4af6603a7
     maintainers:
@@ -57,7 +70,7 @@ entries:
     version: 0.0.5
   - apiVersion: v2
     appVersion: latest
-    created: "2026-12-22T16:54:36.096523336Z"
+    created: "2026-12-22T16:55:37.723589784Z"
     description: LiteLLM Proxy deployment
     digest: 24287a6fa135edfb3a11dfff27da341f84dc57bf30f806afc86104a2df7d4294
     maintainers:
@@ -70,7 +83,7 @@ entries:
     version: 0.0.4
   - apiVersion: v2
     appVersion: latest
-    created: "2026-12-22T16:54:36.096331058Z"
+    created: "2026-12-22T16:55:37.723204996Z"
     description: LiteLLM Proxy deployment
     digest: 34bdba64031299edda7a1d5aced09adb48656239b95b7658167a0751d514e144
     maintainers:
@@ -83,7 +96,7 @@ entries:
     version: 0.0.3
   - apiVersion: v2
     appVersion: latest
-    created: "2026-12-22T16:54:36.0960847Z"
+    created: "2026-12-22T16:55:37.722782307Z"
     description: LiteLLM Proxy deployment
     digest: 47c2f39d4d1fde923572226f5bc6290f73ebc17337d615cab0a68dd98e78caca
     maintainers:
@@ -96,7 +109,7 @@ entries:
     version: 0.0.2
   - apiVersion: v2
     appVersion: latest
-    created: "2026-12-22T16:54:36.09579664Z"
+    created: "2026-12-22T16:55:37.722385936Z"
     description: LiteLLM Proxy deployment
     digest: ce36408c04e95358059440324fa05d447553eefab0e0d99aa9dc26df14de3294
     maintainers:
@@ -110,9 +123,9 @@ entries:
   vllm:
   - apiVersion: v2
     appVersion: latest
-    created: "2026-12-22T16:54:36.098027052Z"
+    created: "2026-12-22T16:55:37.728271926Z"
     description: A Helm chart for deploying a vLLM endpoint
-    digest: 497874ce0617d37ad2c104bce1f7ffcb411689d35bb11d08a152d4b72b22445d
+    digest: 1a6f7b5e1871c2631c921b00045ca654070ec59f3f19a1d19b33cf170fba2a42
     maintainers:
     - email: staff@c3se.chalmers.se
       name: C3SE Staff
@@ -123,7 +136,7 @@ entries:
     version: 0.0.12
   - apiVersion: v2
     appVersion: latest
-    created: "2026-12-22T16:54:36.097788866Z"
+    created: "2026-12-22T16:55:37.727019469Z"
     description: A Helm chart for deploying a vLLM endpoint
     digest: e81ede48db0a6806a8cd957ef1289308a7abe63c24851902c0d85a7d0b322f84
     maintainers:
@@ -136,7 +149,7 @@ entries:
     version: 0.0.11
   - apiVersion: v2
     appVersion: latest
-    created: "2026-12-22T16:54:36.097544932Z"
+    created: "2026-12-22T16:55:37.72631873Z"
     description: A Helm chart for deploying a vLLM endpoint
     digest: 574179b3ae9c0415fc68b8131517ef2fd25c136a54611c9048922e7ffe67c6b1
     maintainers:
@@ -149,7 +162,7 @@ entries:
     version: 0.0.10
   - apiVersion: v2
     appVersion: latest
-    created: "2026-12-22T16:54:36.100292502Z"
+    created: "2026-12-22T16:55:37.730934868Z"
     description: A Helm chart for deploying a vLLM endpoint
     digest: b899d1d34117db4c00527a1ab1408f028d2efc1a35f8a5fa2e8a5c1b1b689f17
     maintainers:
@@ -162,7 +175,7 @@ entries:
     version: 0.0.9
   - apiVersion: v2
     appVersion: latest
-    created: "2026-12-22T16:54:36.10010375Z"
+    created: "2026-12-22T16:55:37.730606656Z"
     description: A Helm chart for deploying a vLLM endpoint
     digest: 642982b41e6396c2aaa0fbff57a1fa7e6f0964f7931a553b8ec188fb6e8120a0
     maintainers:
@@ -175,7 +188,7 @@ entries:
     version: 0.0.8
   - apiVersion: v2
     appVersion: latest
-    created: "2026-12-22T16:54:36.099895109Z"
+    created: "2026-12-22T16:55:37.730290245Z"
     description: A Helm chart for deploying a vLLM endpoint
     digest: a1a6d93a25f1af55e8c49bb97b49d8d82f21de17efa933ee035731790311a64c
     maintainers:
@@ -188,7 +201,7 @@ entries:
     version: 0.0.7
   - apiVersion: v2
     appVersion: latest
-    created: "2026-12-22T16:54:36.099695921Z"
+    created: "2026-12-22T16:55:37.729947505Z"
     description: A Helm chart for deploying a vLLM endpoint
     digest: da2343c4a92f286dcd956200733e8e61e315dc41d3caf2e3359ac42c9f5e5b5d
     maintainers:
@@ -201,7 +214,7 @@ entries:
     version: 0.0.6
   - apiVersion: v2
     appVersion: latest
-    created: "2026-12-22T16:54:36.09950793Z"
+    created: "2026-12-22T16:55:37.729587903Z"
     description: A Helm chart for deploying a vLLM endpoint
     digest: 1a39daa72c61c24594ce3fd65a3a5ebf2de713ccb00047627e0fe4b2b2fb7d8d
     maintainers:
@@ -214,7 +227,7 @@ entries:
     version: 0.0.5
   - apiVersion: v2
     appVersion: latest
-    created: "2026-12-22T16:54:36.099265027Z"
+    created: "2026-12-22T16:55:37.729265792Z"
     description: A Helm chart for deploying a vLLM endpoint
     digest: 776b84862704830ffd02f7bbca61d8e0eb86a69719c6089e57693f158cd4f1b1
     maintainers:
@@ -227,7 +240,7 @@ entries:
     version: 0.0.4
   - apiVersion: v2
     appVersion: latest
-    created: "2026-12-22T16:54:36.098684224Z"
+    created: "2026-12-22T16:55:37.728923022Z"
     description: A Helm chart for deploying a vLLM endpoint
     digest: 70a9ec5673cd76380cffd1351ac129957e37405335322af3d6e42b3800401991
     maintainers:
@@ -240,7 +253,7 @@ entries:
     version: 0.0.3
   - apiVersion: v2
     appVersion: latest
-    created: "2026-12-22T16:54:36.09823314Z"
+    created: "2026-12-22T16:55:37.728594939Z"
     description: A Helm chart for deploying a vLLM endpoint
     digest: 4a66948df978e3ce480652b5031736edf7e6d2b04ec587cef89d4477028813bd
     maintainers:
@@ -253,7 +266,7 @@ entries:
     version: 0.0.2
   - apiVersion: v2
     appVersion: latest
-    created: "2026-12-22T16:54:36.097350762Z"
+    created: "2026-12-22T16:55:37.725685267Z"
     description: A Helm chart for deploying a vLLM endpoint
     digest: b1f9b0dd6abb7bb5c3ae7a0b12c9a58fe3c81e51bd84076ae54420e0a22de604
     maintainers:
@@ -264,4 +277,4 @@ entries:
     urls:
     - https://c3se.github.io/charts/vllm-0.0.1.tgz
     version: 0.0.1
-generated: "2026-12-22T16:54:36.093163256Z"
+generated: "2026-12-22T16:55:37.718289958Z"
