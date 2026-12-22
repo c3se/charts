@@ -48,7 +48,7 @@ questions:
     required: true
     group: Postgres
 
-  - variable: postgres.password
+  - variable: postgres.size
     label: Database size
     description: Postgresql database storage space
     type: string
