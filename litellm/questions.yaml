@@ -48,6 +48,13 @@ questions:
     required: true
     group: Postgres
 
+  - variable: postgres.password
+    label: Database size
+    description: Postgresql database storage space
+    type: string
+    required: true
+    group: Postgres
+
   - variable: redis.password
     label: Redis password
     description: Redis password

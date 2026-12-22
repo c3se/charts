@@ -22,4 +22,4 @@ spec:
         name: {{ include "litellm.fullname" . }}-pg-secret
   instances: 2
   storage:
-    size: "5Gi"
+    size: {{ .Values.postgres.size }}Gi
