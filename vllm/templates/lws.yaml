@@ -43,7 +43,7 @@ spec:
                 request: {{ printf "%s%s" (ternary "mps-" "" (lt (.Values.resources.gpu | float64) 1.0)) "gpu" | quote }}
             envFrom:
               - secretRef:
-                name: {{ include "vllm.fullname" . }}-env
+                  name: {{ include "vllm.fullname" . }}-env
             ports:
             - name: http
               containerPort: {{ .Values.service.targetPort }}
@@ -117,7 +117,7 @@ spec:
                 request: {{ printf "%s%s" (ternary "mps-" "" (lt (.Values.resources.gpu | float64) 1.0)) "gpu" | quote }}
             envFrom:
               - secretRef:
-                name: {{ include "vllm.fullname" . }}-env
+                  name: {{ include "vllm.fullname" . }}-env
             volumeMounts:
             - name: cache-volume
               mountPath: /root/.cache/huggingface
