@@ -65,6 +65,15 @@ questions:
     default: true
     required: true
 
+  - variable: secretEnvText
+    label: Secret environment variables
+    description: >-
+      Enter one KEY=value pair per line.
+      Example: HF_TOKEN=your-hf-token
+      Do not use quotes around values.
+    type: multiline
+    required: false
+
   - variable: httpRoute.enabled
     label: "Enable HTTPRoute"
     description: "Create HTTPRoute for external access via gateway"

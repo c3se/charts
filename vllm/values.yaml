@@ -36,6 +36,9 @@ resources:
   gpu: 1
   gpu_model: "NVIDIA A40"
 
+secretEnvText: |
+  HF_TOKEN=
+
 deployment:
   progressDeadlineSeconds: 1200
   revisionHistoryLimit: 3
