@@ -49,6 +49,9 @@ spec:
           - >-
             vllm serve {{ .Values.model.name }}
             {{ join " " .Values.model.args }}
+        envFrom:
+          - secretRef:
+              name: {{ include "vllm.fullname" . }}-env
         ports:
         - name: http
           containerPort: {{ .Values.service.targetPort }}
